@@ -192,11 +192,10 @@
         {
             "sellToken": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
             "buyToken": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-            "symbols": "cbBTC > WBTC > WETH",
+            "symbols": "cbBTC > WETH",
             "dex": "uniV3",
             "path": [
                 "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
-                "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
                 "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
             ]
         },
@@ -771,11 +770,11 @@
         {
             "sellToken": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
             "buyToken": "0xdc035d45d973e3ec169d2276ddab16f1e407384f",
-            "symbols": "WETH > DAI > USDS",
+            "symbols": "WETH > USDC > USDS",
             "dex": "uniV3",
             "path": [
                 "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-                "0x6b175474e89094c44da98b954eedeac495271d0f",
+                "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
                 "0xdc035d45d973e3ec169d2276ddab16f1e407384f"
             ]
         },
@@ -884,21 +883,21 @@
         {
             "sellToken": "0xda5e1988097297dcdc1f90d4dfe7909e847cbef6",
             "buyToken": "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d",
-            "symbols": "WLFI > WETH > USD1",
+            "symbols": "WLFI > USD1",
             "dex": "uniV3",
             "path": [
                 "0xda5e1988097297dcdc1f90d4dfe7909e847cbef6",
-                "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
                 "0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d"
             ]
         },
         {
             "sellToken": "0xda5e1988097297dcdc1f90d4dfe7909e847cbef6",
             "buyToken": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-            "symbols": "WLFI > WETH",
+            "symbols": "WLFI > USDC > WETH",
             "dex": "uniV3",
             "path": [
                 "0xda5e1988097297dcdc1f90d4dfe7909e847cbef6",
+                "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
                 "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
             ]
         },
