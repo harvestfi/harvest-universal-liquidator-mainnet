@@ -202,11 +202,10 @@
         {
             "sellToken": "0xc00e94cb662c3520282e6f5717214004a7f26888",
             "buyToken": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-            "symbols": "COMP > USDC > WETH",
-            "dex": "uniV3",
+            "symbols": "COMP > WETH",
+            "dex": "sushi",
             "path": [
                 "0xc00e94cb662c3520282e6f5717214004a7f26888",
-                "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
                 "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
             ]
         },
@@ -224,10 +223,11 @@
         {
             "sellToken": "0xc00e94cb662c3520282e6f5717214004a7f26888",
             "buyToken": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
-            "symbols": "COMP > USDC",
-            "dex": "uniV3",
+            "symbols": "COMP > WETH > USDC",
+            "dex": "sushi",
             "path": [
                 "0xc00e94cb662c3520282e6f5717214004a7f26888",
+                "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
                 "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
             ]
         },
@@ -651,11 +651,10 @@
         {
             "sellToken": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
             "buyToken": "0xc00e94cb662c3520282e6f5717214004a7f26888",
-            "symbols": "WETH > USDC > COMP",
-            "dex": "uniV3",
+            "symbols": "WETH > COMP",
+            "dex": "sushi",
             "path": [
                 "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
-                "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
                 "0xc00e94cb662c3520282e6f5717214004a7f26888"
             ]
         },
